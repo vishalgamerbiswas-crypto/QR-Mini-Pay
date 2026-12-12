@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">QR Mini Pay</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_create">Create QR</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="upi_disclaimer">Format validation only — does not verify bank ownership or confirm payment completion.</string>
+    <string name="on_device_storage_notice">On-device mode active. Cloud Google Sign-In and cross-device sync require Firebase setup, which was declined. Your UPI profile and QR history are stored privately on this device.</string>
+</resources>

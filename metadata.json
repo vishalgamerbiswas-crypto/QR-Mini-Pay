@@ -1,0 +1,6 @@
+{
+  "name": "QR Mini Pay",
+  "description": "Generate, customize, save, and share dynamic UPI payment QR codes with cloud history and Google sign-in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
