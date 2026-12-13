@@ -1,0 +1,1 @@
+Create your own customized UPI payment QR code in seconds! Simply enter your UPI ID, select your desired payment amount (₹10, ₹20, ₹30, or any custom amount), and generate a personalized QR code. Share your QR code with anyone and let them scan it using any compatible UPI payment app to make payments easily and conveniently.
